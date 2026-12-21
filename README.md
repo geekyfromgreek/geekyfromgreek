@@ -24,7 +24,7 @@
 - 🏆 **National Hackathon Winner** – **Gen AI Hackathon (TECHSITRC 2026)**.
 - 🏆 **Hackathon Winner** – **KIM IGNITE 2026 – Nashik Edition, Track 3**.
 - 🏆 **Hackathon Winner** – [**Hacktoberfest Hack Day Nashik × Hustler Hive**](https://events.mlh.com/events/14889-hacktoberfest-hack-day-nashik-x-hustler-hive) with [**Passage**](https://github.com/TheOnlySG/Hacktoberfest).
-- 💻 **Hack-A-Night** – Built [**Ride Pooling**](https://github.com/geekyfromgreek/ride-pooling) for the 24-hour hackathon hosted by [PVG Nashik](https://www.linkedin.com/posts/pune-vidyarthi-griha-s-college-of-engineering-nashik_hackanight-24hourhackathon-hackathon-activity-7515373980778868736-RwLx).
+- 🏆 **National Hackathon Winner** – [**Hack-A-Night**](https://www.linkedin.com/posts/pune-vidyarthi-griha-s-college-of-engineering-nashik_hackanight-24hourhackathon-hackathon-activity-7515373980778868736-RwLx), PVG Nashik; built [**Ride Pooling**](https://github.com/geekyfromgreek/ride-pooling).
 - 📚 **Currently Learning:** SIH 2026 Problem Statement 26142, Deep Learning, Computer Vision, Image Super-Resolution, and Remote Sensing/Satellite Imagery.
 - 🔬 **Current Focus:** Building with deep learning models for satellite image super-resolution while expanding practical AI/ML expertise.
 - 🌱 **Goal:** Become a skilled AI/ML Engineer by continuously learning, building, and contributing to impactful AI solutions.
